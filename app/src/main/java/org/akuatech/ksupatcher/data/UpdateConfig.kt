@@ -1,10 +1,10 @@
 package org.akuatech.ksupatcher.data
 
 object UpdateConfig {
-    const val appOwner = "akuatech"
+    const val appOwner = "kjdev16"
     const val appRepo = "ksupatcher"
 
-    const val ksuLkmOwner = "cyberknight777"
+    const val ksuLkmOwner = "kjdev16"
     const val ksuLkmRepo = "ksu-lkm"
     const val ksuModuleAsset = "kernelsu.ko"
     const val ksunModuleAsset = "kernelsu_next.ko"
